@@ -1,4 +1,3 @@
-
 Mushroom Kingdom :
 
 
@@ -17,3 +16,4 @@ Mushroom Kingdom :
       Assets used :
 
       • https://i.stack.imgur.com/4Ox1k.png (texture)
+![](https://cdn.discordapp.com/attachments/807270042369785893/810531118805286922/unknown.png)
