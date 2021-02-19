@@ -16,3 +16,5 @@ Thwomp Paradise :
       Assets used :
 
       • https://lh3.googleusercontent.com/dlF3WjJIEYdgoNb5uVuXVO76QDOFDvJiRcxP530OUZwav9_3SYnofDHf3mQCVCwaGqmjsdAU81aHFF2q_2DhqA=s400 (texture)
+
+![](https://www.mariowiki.com/images/c/c6/SMM-NSMBU-MushroomPlatform.png)
